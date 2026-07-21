@@ -1,0 +1,6 @@
+[7560:37636:0721/171405.011:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[7560:37636:0721/171405.062:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[54728:51960:0721/171408.534:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-5A5FC4ADF570BC81E8F26C7AAD82D129 will be ignored
+[7560:37636:0721/171413.200:ERROR:device_event_log_impl.cc(196)] [17:14:12.871] USB: usb_service_win.cc:445 Failed to parse device interface GUID:
+[7560:37636:0721/171414.533:ERROR:device_event_log_impl.cc(196)] [17:14:14.534] USB: usb_device_handle_win.cc:959 Interface handle not available for control transfer.
+[7560:37636:0721/171541.478:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

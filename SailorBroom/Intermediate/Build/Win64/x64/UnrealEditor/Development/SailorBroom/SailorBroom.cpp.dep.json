@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\fork\\sailorbroom\\sailorbroom\\source\\sailorbroom\\sailorbroom.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\fork\\sailorbroom\\sailorbroom\\intermediate\\build\\win64\\x64\\sailorbroomeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\fork\\sailorbroom\\sailorbroom\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\sailorbroom\\definitions.sailorbroom.h",
+            "c:\\fork\\sailorbroom\\sailorbroom\\source\\sailorbroom\\sailorbroom.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

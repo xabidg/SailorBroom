@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Fork\\SailorBroom\\SailorBroom\\Source\\SailorBroom\\SailorBroom.Build.cs",
+		"C:\\Fork\\SailorBroom\\SailorBroom\\Source\\SailorBroom.Target.cs",
+		"C:\\Fork\\SailorBroom\\SailorBroom\\Source\\SailorBroomEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.4"
+}

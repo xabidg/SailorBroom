@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "SailorBroom",
+			"Path": "..\\Source\\SailorBroom.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "SailorBroomEditor",
+			"Path": "..\\Source\\SailorBroomEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

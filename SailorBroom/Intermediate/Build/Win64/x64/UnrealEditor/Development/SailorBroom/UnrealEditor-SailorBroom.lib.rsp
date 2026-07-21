@@ -1,0 +1,13 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-SailorBroom.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Fork/SailorBroom/SailorBroom/Intermediate/Build/Win64/x64/SailorBroomEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Fork/SailorBroom/SailorBroom/Intermediate/Build/Win64/x64/UnrealEditor/Development/SailorBroom/SailorBroom.cpp.obj"
+"C:/Fork/SailorBroom/SailorBroom/Intermediate/Build/Win64/x64/UnrealEditor/Development/SailorBroom/PerModuleInline.gen.cpp.obj"
+"C:/Fork/SailorBroom/SailorBroom/Intermediate/Build/Win64/x64/UnrealEditor/Development/SailorBroom/Default.rc2.res"
+/OUT:"C:/Fork/SailorBroom/SailorBroom/Intermediate/Build/Win64/x64/UnrealEditor/Development/SailorBroom/UnrealEditor-SailorBroom.lib"
